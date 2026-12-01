@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Complete Profile</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Hide scrollbar for cleaner mobile look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white antialiased transition-colors duration-200">
+<div class="relative flex h-full min-h-screen w-full max-w-md mx-auto flex-col overflow-x-hidden shadow-2xl bg-background-light dark:bg-background-dark group/design-root">
+<!-- TopAppBar -->
+<div class="flex items-center px-4 py-4 justify-between sticky top-0 z-10 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur-sm">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-white" style="font-size: 24px;">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em]">Complete Profile</h2>
+<div class="size-10"></div> <!-- Spacer for centering -->
+</div>
+<!-- PageIndicators -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-2">
+<div class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+<div class="h-2 w-8 rounded-full bg-primary"></div>
+<div class="h-2 w-2 rounded-full bg-slate-300 dark:bg-slate-700"></div>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 flex flex-col px-6 pb-24">
+<!-- ProfileHeader -->
+<div class="flex flex-col items-center gap-4 pt-6 pb-6">
+<div class="relative group cursor-pointer">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-28 w-28 border-4 border-white dark:border-slate-800 shadow-md transition-transform active:scale-95" data-alt="Placeholder abstract avatar gradient in soft blues" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCPCpLKo257n2gDEvAve1qGuqkGjrCkAhnppZUkf6ATdiAKhauclpfr0DyzlcuvmtwvzV6xUc_z6pe13i3T9oE32Tv-XCWh6YAIl_nlQUkobFJkT9tHww2b9qHyyFZbiF7gkx6vqQGa4ujodXR_Xw8BKv8Ss_QhAvbtuQsEkMt4MqSPMDIGmbffvK6Q1svXb18LXK9pgX2CjavWkDqwuVBTf-zsEsAW4r_Oclfm40iP7ZuGzLR0RVhlHUKOjNsYvG0SOmo4LF5hjuE");'>
+</div>
+<div class="absolute bottom-0 right-0 bg-primary p-2 rounded-full border-2 border-white dark:border-slate-800 flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-white" style="font-size: 18px;">photo_camera</span>
+</div>
+</div>
+<div class="text-center">
+<p class="text-primary font-medium text-sm">Upload Photo</p>
+</div>
+</div>
+<!-- HeadlineText & BodyText -->
+<div class="pb-6">
+<h2 class="text-slate-900 dark:text-white tracking-tight text-[28px] font-bold leading-tight text-left pb-2">Tell us about yourself</h2>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-normal">To provide the best healthcare, we need to know a little more about you.</p>
+</div>
+<!-- Form Fields -->
+<div class="flex flex-col gap-5">
+<!-- Date of Birth -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold leading-tight">Date of Birth</label>
+<div class="relative">
+<input class="w-full h-12 rounded-xl bg-white dark:bg-slate-800 border-none text-slate-900 dark:text-white placeholder-slate-400 pl-4 pr-10 focus:ring-2 focus:ring-primary shadow-sm" placeholder="DD/MM/YYYY" type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-slate-400" style="font-size: 24px;">calendar_today</span>
+</div>
+</div>
+<!-- Gender -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold leading-tight">Gender</label>
+<div class="grid grid-cols-3 gap-3">
+<button class="h-10 rounded-lg bg-primary text-white font-medium text-sm transition-all shadow-sm ring-2 ring-primary ring-offset-1 ring-offset-background-light dark:ring-offset-background-dark">Male</button>
+<button class="h-10 rounded-lg bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium text-sm border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all">Female</button>
+<button class="h-10 rounded-lg bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-medium text-sm border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 transition-all">Other</button>
+</div>
+</div>
+<!-- Phone Number -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold leading-tight">Mobile Number</label>
+<div class="flex gap-3">
+<div class="relative w-24 shrink-0">
+<select class="w-full h-12 rounded-xl bg-white dark:bg-slate-800 border-none text-slate-900 dark:text-white focus:ring-2 focus:ring-primary shadow-sm appearance-none pl-4 pr-8">
+<option>US +1</option>
+<option>UK +44</option>
+<option>CA +1</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-3.5 text-slate-400 pointer-events-none" style="font-size: 20px;">expand_more</span>
+</div>
+<input class="flex-1 h-12 rounded-xl bg-white dark:bg-slate-800 border-none text-slate-900 dark:text-white placeholder-slate-400 px-4 focus:ring-2 focus:ring-primary shadow-sm" placeholder="(555) 000-0000" type="tel"/>
+</div>
+</div>
+<!-- Address -->
+<div class="flex flex-col gap-2">
+<label class="text-slate-900 dark:text-slate-100 text-sm font-semibold leading-tight">Home Address</label>
+<div class="relative">
+<input class="w-full h-12 rounded-xl bg-white dark:bg-slate-800 border-none text-slate-900 dark:text-white placeholder-slate-400 pl-10 pr-10 focus:ring-2 focus:ring-primary shadow-sm" placeholder="Search for your address" type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-3 text-slate-400" style="font-size: 24px;">search</span>
+<button class="absolute right-2 top-2 p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors group/loc">
+<span class="material-symbols-outlined text-primary group-hover/loc:scale-110 transition-transform" style="font-size: 24px;">my_location</span>
+</button>
+</div>
+<p class="text-xs text-slate-500 dark:text-slate-400 px-1">Used to find nurses near you</p>
+</div>
+</div>
+</div>
+<!-- Fixed Bottom Action -->
+<div class="fixed bottom-0 w-full max-w-md bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 p-4 pb-8 flex flex-col gap-3 z-20">
+<button class="w-full bg-primary hover:bg-blue-600 active:bg-blue-700 text-white font-bold h-12 rounded-xl transition-colors shadow-lg shadow-blue-500/20 flex items-center justify-center gap-2">
+                Save &amp; Continue
+            </button>
+<div class="flex items-center justify-center gap-1.5 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined" style="font-size: 14px;">lock</span>
+<span class="text-xs font-medium">Your data is encrypted and secure</span>
+</div>
+</div>
+</div>
+</body></html>

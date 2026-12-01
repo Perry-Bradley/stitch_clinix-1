@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Consultation Chat</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #334155;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 h-screen flex flex-col overflow-hidden">
+<!-- Header -->
+<header class="flex-none bg-white/80 dark:bg-[#1f2937]/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-700 sticky top-0 z-50">
+<div class="flex items-center justify-between px-4 py-3">
+<div class="flex items-center gap-3 overflow-hidden">
+<button class="p-2 -ml-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors text-slate-600 dark:text-slate-300">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</button>
+<div class="relative">
+<div class="size-10 rounded-full bg-cover bg-center border border-slate-200 dark:border-slate-600" data-alt="Portrait of Dr. Sarah Jenkins" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDtZlc52rejccnE0HSpp21FuPEBaFRPm2i5Bq5lxE93Lmi98KtpmeECtk81csrp19oQHH5dgTg-_bTn-ZuksJbxE_mvk4k2T2KKA6zbAYZlpX2xPsxtl66rXFau7iNsiR0o47jl8Xb4QbTjXAAYf-qNbPyEmJIstFbYXa1SyEKwzN6n28gGepVdi73eWiuFVXZnrmfTjzk6AbAfmuCaeev7Ug7nIBmlzwYEO41cTvKAV7gbxgHXJpvu0p0-i0yfvRk7ArrQhpQVJnI');">
+</div>
+<div class="absolute bottom-0 right-0 size-3 bg-green-500 rounded-full border-2 border-white dark:border-[#1f2937]"></div>
+</div>
+<div class="flex flex-col justify-center min-w-0">
+<h2 class="text-base font-bold leading-tight truncate text-slate-900 dark:text-white">Dr. Sarah Jenkins</h2>
+<p class="text-xs text-primary font-medium truncate">Online</p>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button class="p-2 rounded-full text-primary hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+</button>
+<button class="p-2 rounded-full text-primary hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">videocam</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Chat Area -->
+<main class="flex-1 overflow-y-auto overflow-x-hidden p-4 flex flex-col gap-4">
+<!-- Encryption Notice -->
+<div class="flex justify-center py-2">
+<div class="flex items-center gap-1.5 px-3 py-1 bg-yellow-100/50 dark:bg-yellow-900/20 rounded-full">
+<span class="material-symbols-outlined text-[14px] text-yellow-600 dark:text-yellow-500">lock</span>
+<span class="text-[10px] font-medium text-yellow-700 dark:text-yellow-500 uppercase tracking-wide">End-to-end Encrypted</span>
+</div>
+</div>
+<!-- Date Separator -->
+<div class="flex justify-center py-2">
+<span class="text-xs font-medium text-slate-400 dark:text-slate-500 bg-slate-200/50 dark:bg-slate-800/50 px-3 py-1 rounded-full">Today, 10:30 AM</span>
+</div>
+<!-- System Message -->
+<div class="flex justify-center pb-2">
+<p class="text-xs text-slate-400 dark:text-slate-500 italic">Consultation started with Dr. Sarah Jenkins</p>
+</div>
+<!-- Incoming Message (Doctor) -->
+<div class="flex items-end gap-2 max-w-[85%] self-start group">
+<div class="size-8 rounded-full bg-cover bg-center shrink-0 border border-slate-200 dark:border-slate-700" data-alt="Small portrait of Dr. Sarah Jenkins" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDcol9tKvgUEYkfdQM4W8XFUqJ9pMwlyUjPH396-xNINItSlsbL8_o_Nx-4mBdWijFKaRuruRjEErwWomMLo-Ev6INP9wbhoYHCWT_dcdNU-qJONhl1c-lBrtmIKznF_ETPOv47OE3XeiZO8q7GxaESsnbkIWgkXfvsPRzFYRu_Pvm10opbfDwktw3uNpk-EhKm5OgdbNyNhButLWMqEV03fdHeh4E01caS7Fgl7SHLPHL2q8w2NK7hMsL8M6NRqoTatnExqxCG1Cg');">
+</div>
+<div class="flex flex-col gap-1">
+<div class="bg-white dark:bg-[#1f2937] p-3 rounded-2xl rounded-bl-none shadow-sm border border-slate-100 dark:border-slate-700">
+<p class="text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
+                        Hello! I see you've booked a consultation regarding some side effects. How can I help you today?
+                    </p>
+</div>
+<span class="text-[10px] text-slate-400 pl-1">10:31 AM</span>
+</div>
+</div>
+<!-- Outgoing Message (Patient) -->
+<div class="flex items-end gap-2 max-w-[85%] self-end flex-row-reverse group">
+<!-- Optional: User Avatar or omit for iOS style. Keeping for consistency with request -->
+<div class="flex flex-col gap-1 items-end">
+<div class="bg-primary p-3 rounded-2xl rounded-br-none shadow-md text-white">
+<p class="text-sm leading-relaxed">
+                        Hi Dr. Jenkins. Yes, I started the Amoxicillin yesterday and I'm feeling a bit nauseous. Is this normal?
+                    </p>
+</div>
+<div class="flex items-center gap-1 pr-1">
+<span class="text-[10px] text-slate-400">10:33 AM</span>
+<span class="material-symbols-outlined text-[14px] text-primary">done_all</span>
+</div>
+</div>
+</div>
+<!-- Incoming Message (Doctor) -->
+<div class="flex items-end gap-2 max-w-[85%] self-start group">
+<div class="size-8 rounded-full bg-cover bg-center shrink-0 border border-slate-200 dark:border-slate-700" data-alt="Small portrait of Dr. Sarah Jenkins" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAVgSkMYN_Efc2r88LOEE2tltLwJveoX-bTMxDK6wsu7Mx5C69qBUyLUfgY_us8z58M50wpcg7CU7J1ykGRJ8j_fqCHFprnyUdc1fXiI-g_r2K7oRS1nHUn6xUPtDxsJwX5ZdNs9lsWPgZ6lSl-bUx0q6dml43n01y9aiBqhn5A6h-bexvb5gKAzq9rLET8SlWubzJ43872y-X6RgTv8p0J1z9LrT7Q1tRSnqqlT-vq8lpK-K7nZmDUyDcG72ziHpdImlh6DVs9hZs');">
+</div>
+<div class="flex flex-col gap-1">
+<div class="bg-white dark:bg-[#1f2937] p-3 rounded-2xl rounded-bl-none shadow-sm border border-slate-100 dark:border-slate-700">
+<p class="text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
+                        Nausea is a common side effect, especially if taken on an empty stomach. Try taking it with a meal.
+                    </p>
+</div>
+<div class="bg-white dark:bg-[#1f2937] p-3 rounded-2xl rounded-bl-none shadow-sm border border-slate-100 dark:border-slate-700 mt-1">
+<p class="text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
+                        Here is the information sheet for your reference.
+                    </p>
+<!-- File Attachment -->
+<div class="mt-3 flex items-center gap-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700">
+<div class="flex items-center justify-center size-10 rounded-lg bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 shrink-0">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-semibold text-slate-900 dark:text-white truncate">Amoxicillin_Info.pdf</p>
+<p class="text-xs text-slate-500 truncate">1.2 MB • PDF Document</p>
+</div>
+<button class="p-2 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+</div>
+<span class="text-[10px] text-slate-400 pl-1">10:34 AM</span>
+</div>
+</div>
+<!-- Outgoing Message (Patient - Short) -->
+<div class="flex items-end gap-2 max-w-[85%] self-end flex-row-reverse group">
+<div class="flex flex-col gap-1 items-end">
+<div class="bg-primary p-3 rounded-2xl rounded-br-none shadow-md text-white">
+<p class="text-sm leading-relaxed">
+                        Okay, I will try that. Thank you!
+                    </p>
+</div>
+<div class="flex items-center gap-1 pr-1">
+<span class="text-[10px] text-slate-400">10:35 AM</span>
+<span class="material-symbols-outlined text-[14px] text-slate-300">check</span>
+</div>
+</div>
+</div>
+<!-- Spacer for scroll -->
+<div class="h-2"></div>
+</main>
+<!-- Input Footer -->
+<footer class="flex-none bg-white dark:bg-[#1f2937] border-t border-slate-200 dark:border-slate-700 p-3 pb-6 safe-area-pb">
+<div class="flex items-end gap-2 max-w-4xl mx-auto">
+<button class="flex items-center justify-center size-10 rounded-full text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors shrink-0">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+<div class="flex-1 bg-slate-100 dark:bg-slate-800 rounded-2xl flex items-center min-h-[40px] px-4 py-2">
+<input class="w-full bg-transparent border-none p-0 text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:ring-0" placeholder="Type your message..." type="text"/>
+</div>
+<button class="flex items-center justify-center size-10 rounded-full bg-primary text-white hover:bg-blue-600 transition-colors shadow-sm shrink-0">
+<span class="material-symbols-outlined text-[20px]">send</span>
+</button>
+</div>
+</footer>
+</body></html>

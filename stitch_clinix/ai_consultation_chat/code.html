@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Consultation Chat</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#137fec",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101922",
+              "surface-light": "#ffffff",
+              "surface-dark": "#1e293b",
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 h-screen w-full flex justify-center overflow-hidden">
+<div class="relative flex flex-col h-full w-full max-w-[430px] bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden sm:rounded-[2rem] sm:my-4 sm:border-[8px] sm:border-slate-900 sm:h-[calc(100vh-2rem)]">
+<header class="flex items-center bg-surface-light dark:bg-surface-dark px-4 py-3 justify-between border-b border-slate-200 dark:border-slate-800 z-10">
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-white" style="font-size: 24px;">arrow_back</span>
+</button>
+<div class="flex flex-col items-center">
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight">AI Health Assistant</h2>
+<div class="flex items-center gap-1">
+<span class="block w-2 h-2 rounded-full bg-green-500"></span>
+<span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Online</span>
+</div>
+</div>
+<button class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-primary" style="font-size: 24px;">info</span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto overflow-x-hidden p-4 space-y-6 bg-background-light dark:bg-background-dark relative">
+<div class="mx-auto w-full max-w-sm bg-blue-50 dark:bg-blue-900/20 border border-blue-100 dark:border-blue-800 rounded-lg p-3 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary shrink-0 mt-0.5" style="font-size: 20px;">medical_services</span>
+<div class="flex-1">
+<p class="text-xs font-semibold text-primary mb-0.5">Medical Disclaimer</p>
+<p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                    This AI provides preliminary advice, not a medical diagnosis. For emergencies, call 911 immediately.
+                </p>
+</div>
+<button class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">
+<span class="material-symbols-outlined" style="font-size: 18px;">close</span>
+</button>
+</div>
+<div class="flex justify-center">
+<span class="text-xs font-medium text-slate-400 dark:text-slate-500">Today 9:41 AM</span>
+</div>
+<div class="flex items-end gap-3 group">
+<div class="relative shrink-0">
+<div class="size-10 rounded-full bg-white dark:bg-slate-700 flex items-center justify-center shadow-sm overflow-hidden">
+<img alt="Abstract robot helper avatar" class="w-full h-full object-cover" data-alt="Abstract white minimalist robot avatar face" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBznUbhoagkWPP1zLciKLbu0j-d3waLUbr2OcKurrYqAw7rTPGKCU1P0K0Zxy27NVmld1lAvV_WzQfVkahctTTAOcwotO7183Rm98KwiLCFa01NXKvd2OS9qYoRjSdfxF75FHCC537DYunOgh6VApI8613ofmxXwvkixEtG8wPG_cyuAqOnx4-JWO6SADY2PrFkFevkDeNmwrgjWom-kXVC2-eioiCEWC1i3CyLaAs_KpsItpSfYYfJzSdtSaSHZUGOzDj285-N5f4"/>
+</div>
+<div class="absolute -bottom-0.5 -right-0.5 bg-primary rounded-full p-0.5 border-2 border-background-light dark:border-background-dark">
+<span class="material-symbols-outlined text-white block" style="font-size: 10px;">smart_toy</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 items-start max-w-[80%]">
+<span class="text-slate-500 dark:text-slate-400 text-[11px] font-medium ml-1">Clinix AI</span>
+<div class="rounded-2xl rounded-tl-sm px-4 py-3 bg-white dark:bg-surface-dark shadow-sm text-slate-800 dark:text-slate-100 text-[15px] leading-relaxed border border-slate-100 dark:border-slate-700">
+                    Hello! I am your AI Health Assistant. How can I help you today?
+                </div>
+</div>
+</div>
+<div class="flex gap-2 overflow-x-auto no-scrollbar pb-1 pl-[3.25rem]">
+<button class="flex shrink-0 items-center gap-2 rounded-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-slate-700 px-4 py-2 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-primary" style="font-size: 18px;">stethoscope</span>
+<span class="text-slate-700 dark:text-slate-200 text-xs font-medium">Check Symptoms</span>
+</button>
+<button class="flex shrink-0 items-center gap-2 rounded-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-slate-700 px-4 py-2 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-primary" style="font-size: 18px;">location_on</span>
+<span class="text-slate-700 dark:text-slate-200 text-xs font-medium">Find a Clinic</span>
+</button>
+<button class="flex shrink-0 items-center gap-2 rounded-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-slate-700 px-4 py-2 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined text-primary" style="font-size: 18px;">calendar_month</span>
+<span class="text-slate-700 dark:text-slate-200 text-xs font-medium">Book Nurse</span>
+</button>
+</div>
+<div class="flex items-end gap-3 justify-end group">
+<div class="flex flex-col gap-1 items-end max-w-[80%]">
+<span class="text-slate-500 dark:text-slate-400 text-[11px] font-medium mr-1">You</span>
+<div class="rounded-2xl rounded-tr-sm px-4 py-3 bg-primary text-white shadow-md shadow-blue-500/20 text-[15px] leading-relaxed">
+                    I have a fever and sore throat.
+                </div>
+</div>
+<div class="size-10 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden shrink-0">
+<img alt="Portrait of a user" class="w-full h-full object-cover" data-alt="Young man portrait avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhq95xttntx4-lieJel8o5jUV7NE3dctzU56dBoTmDUm1sxsYGxEUQ5iTViz9XnbTXsR0frRXeIToo9H6ltZ8odNwDx-FOyIFbQ_WULlSvNKbf5PGrA0ZVpPBer3cEs8C3fmj8ju9z0c_u-MVXWX8iGPMAQawm_fb5vZEcX_tF457GyFa5NfvTilsluEgUBnsEXHZxMtbdRIE96vvVqXWpVSvk9fFG0M5bGxRGKipZ9WC6WIPOXajGPLynVPxm5N1jz0DyiE4pwCU"/>
+</div>
+</div>
+<div class="flex items-end gap-3 group">
+<div class="relative shrink-0">
+<div class="size-10 rounded-full bg-white dark:bg-slate-700 flex items-center justify-center shadow-sm overflow-hidden">
+<img alt="Abstract robot helper avatar" class="w-full h-full object-cover" data-alt="Abstract white minimalist robot avatar face" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYw34ncPzaSodhhhed7tw6UuXouQniT9pSq4JE97o5g_aarwIODChywZ7e5-CC8AFgHEzYZdxcMz98x4YYIF7i-X9eKdWZYqjTryra3c5bW1HdtTO3lMnVVQVA4gJBYyt0lYY7iCgAKWRO-8-fGrFgOTXl_boEM6rQkeAy6vEPpd94SMdm7TYXFoYI7tQZN5Sq1QyEjSoPsEXo8CoeTu6LD7VrQXcKqchw84LlQ59_lBih1HMDBGHUbw0i2vWYMi-Ps4t0eNP28Gs"/>
+</div>
+</div>
+<div class="flex flex-col gap-1 items-start max-w-[80%]">
+<span class="text-slate-500 dark:text-slate-400 text-[11px] font-medium ml-1">Clinix AI</span>
+<div class="rounded-2xl rounded-tl-sm px-4 py-3 bg-white dark:bg-surface-dark shadow-sm text-slate-800 dark:text-slate-100 text-[15px] leading-relaxed border border-slate-100 dark:border-slate-700">
+                    I'm sorry to hear that. To help me understand better, could you tell me more about your symptoms? For example, when did they start, and do you have any other symptoms like body aches or a cough?
+                </div>
+</div>
+</div>
+<div class="flex items-end gap-3 group animate-pulse">
+<div class="relative shrink-0 opacity-50">
+<div class="size-8 rounded-full bg-white dark:bg-slate-700 flex items-center justify-center shadow-sm overflow-hidden">
+<span class="material-symbols-outlined text-slate-400" style="font-size: 18px;">smart_toy</span>
+</div>
+</div>
+<div class="flex items-center gap-1 rounded-2xl rounded-tl-sm px-4 py-3 bg-white/50 dark:bg-surface-dark/50 text-slate-400 dark:text-slate-500">
+<span class="block w-1.5 h-1.5 bg-current rounded-full animate-bounce"></span>
+<span class="block w-1.5 h-1.5 bg-current rounded-full animate-bounce" style="animation-delay: 0.15s"></span>
+<span class="block w-1.5 h-1.5 bg-current rounded-full animate-bounce" style="animation-delay: 0.3s"></span>
+</div>
+</div>
+<div class="h-16"></div>
+</main>
+<footer class="absolute bottom-0 w-full bg-surface-light dark:bg-surface-dark border-t border-slate-200 dark:border-slate-800 p-3 pb-6 sm:pb-3">
+<div class="flex items-end gap-2">
+<button class="p-2 text-slate-400 hover:text-primary dark:text-slate-500 dark:hover:text-primary transition-colors shrink-0">
+<span class="material-symbols-outlined block" style="font-size: 24px;">add_circle</span>
+</button>
+<div class="flex-1 bg-background-light dark:bg-background-dark rounded-2xl flex items-center min-h-[44px] px-3 py-1 border border-transparent focus-within:border-primary/50 transition-colors">
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-slate-900 dark:text-white placeholder-slate-400 text-[15px] p-0 h-full" placeholder="Type a message..." type="text"/>
+<button class="p-1.5 text-slate-400 hover:text-slate-600 dark:text-slate-500 dark:hover:text-slate-300">
+<span class="material-symbols-outlined block" style="font-size: 20px;">mic</span>
+</button>
+</div>
+<button class="p-2 bg-primary text-white rounded-full hover:bg-blue-600 transition-colors shadow-sm shadow-blue-500/30 shrink-0">
+<span class="material-symbols-outlined block" style="font-size: 20px;">send</span>
+</button>
+</div>
+</footer>
+</div>
+
+</body></html>

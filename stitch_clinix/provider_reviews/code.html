@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Provider Reviews</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "md": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hide for horizontal scrolling */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-gray-100 font-display flex justify-center min-h-screen">
+<!-- Mobile Container -->
+<div class="relative flex h-full min-h-screen w-full max-w-[430px] flex-col bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden">
+<!-- TopAppBar -->
+<div class="sticky top-0 z-50 flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between border-b border-gray-200 dark:border-gray-800">
+<button class="text-slate-900 dark:text-white flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-[24px]">arrow_back_ios_new</span>
+</button>
+<h2 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Reviews</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex size-10 cursor-pointer items-center justify-center rounded-full bg-transparent text-slate-900 dark:text-white hover:bg-gray-100 dark:hover:bg-gray-800">
+<span class="material-symbols-outlined text-[24px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto no-scrollbar pb-20">
+<!-- RatingSummary -->
+<div class="flex flex-col gap-6 p-4 bg-white dark:bg-[#1A2633] shadow-sm mb-4">
+<div class="flex items-start justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-slate-900 dark:text-white text-5xl font-black leading-tight tracking-[-0.033em]">4.8</p>
+<div class="flex gap-1 items-center">
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-0">star_half</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium mt-1">Based on 124 reviews</p>
+</div>
+<div class="flex flex-col gap-2 w-[160px]">
+<!-- 5 Star -->
+<div class="flex items-center gap-2">
+<span class="text-slate-900 dark:text-white text-xs font-medium w-3">5</span>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+<div class="rounded-full bg-primary" style="width: 78%;"></div>
+</div>
+</div>
+<!-- 4 Star -->
+<div class="flex items-center gap-2">
+<span class="text-slate-900 dark:text-white text-xs font-medium w-3">4</span>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+<div class="rounded-full bg-primary" style="width: 15%;"></div>
+</div>
+</div>
+<!-- 3 Star -->
+<div class="flex items-center gap-2">
+<span class="text-slate-900 dark:text-white text-xs font-medium w-3">3</span>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+<div class="rounded-full bg-primary" style="width: 4%;"></div>
+</div>
+</div>
+<!-- 2 Star -->
+<div class="flex items-center gap-2">
+<span class="text-slate-900 dark:text-white text-xs font-medium w-3">2</span>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+<div class="rounded-full bg-primary" style="width: 1%;"></div>
+</div>
+</div>
+<!-- 1 Star -->
+<div class="flex items-center gap-2">
+<span class="text-slate-900 dark:text-white text-xs font-medium w-3">1</span>
+<div class="flex h-2 flex-1 overflow-hidden rounded-full bg-gray-200 dark:bg-gray-700">
+<div class="rounded-full bg-primary" style="width: 2%;"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Chips -->
+<div class="flex gap-3 px-4 pb-4 overflow-x-auto no-scrollbar">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary px-5 shadow-sm transition-colors">
+<p class="text-white text-sm font-semibold leading-normal">All</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#1A2633] border border-gray-200 dark:border-gray-700 px-5 shadow-sm transition-colors hover:bg-gray-50 dark:hover:bg-gray-800">
+<p class="text-slate-700 dark:text-slate-300 text-sm font-medium leading-normal">Newest</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#1A2633] border border-gray-200 dark:border-gray-700 px-5 shadow-sm transition-colors hover:bg-gray-50 dark:hover:bg-gray-800">
+<p class="text-slate-700 dark:text-slate-300 text-sm font-medium leading-normal">Lowest Rated</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-[#1A2633] border border-gray-200 dark:border-gray-700 px-5 shadow-sm transition-colors hover:bg-gray-50 dark:hover:bg-gray-800">
+<p class="text-slate-700 dark:text-slate-300 text-sm font-medium leading-normal">Unreplied</p>
+</button>
+</div>
+<!-- Reviews Feed -->
+<div class="flex flex-col gap-4 px-4">
+<!-- Review Card 1 -->
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-[#1A2633] p-4 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 ring-2 ring-gray-100 dark:ring-gray-700" data-alt="Portrait of a male patient smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBdS6fedjzFQOzDIn_Gk2K6dWzPEEKzm-8iabvhNyiKUndQyL_AYd5n-wQXL_qhMGCkP8dAddrBY2ByJqmEIjDUomhTdlqbuHlvi-0zeuAfAI1vYJJRo6o_YQtbgUEiKkbQ0XohWubz5nB4oPJy0ri6p7uk2FLjHT8Nge-Fs3b_mgM9oOVzhUeKyRbsulkEUbn_qHcjG4IQ8hb9sNKK3wzH1pWZ5jNByEW6GY5lWZ1Q6sI4AtWazbntI2dHH91gBE6ay-t9mI17UEc");'>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-base font-semibold leading-tight">John D.</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-0.5">2 days ago</p>
+</div>
+</div>
+<div class="px-2 py-1 rounded-md bg-blue-50 dark:bg-blue-900/30 text-primary text-xs font-semibold">
+                            Online Consultation
+                        </div>
+</div>
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+</div>
+<p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
+                        Dr. Smith was very attentive during the online consultation. The AI summary helped me understand my prescription better. Highly recommend!
+                    </p>
+<div class="flex items-center justify-between pt-2 border-t border-gray-100 dark:border-gray-800 mt-1">
+<button class="flex items-center gap-1.5 text-primary text-sm font-medium hover:bg-blue-50 dark:hover:bg-blue-900/20 px-3 py-1.5 rounded-lg transition-colors -ml-2">
+<span class="material-symbols-outlined text-[18px]">reply</span>
+                            Reply
+                        </button>
+<div class="flex gap-4">
+<button class="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 transition-colors">
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+<span class="text-xs">12</span>
+</button>
+<button class="flex items-center gap-1.5 text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[18px]">flag</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Review Card 2 -->
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-[#1A2633] p-4 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 ring-2 ring-gray-100 dark:ring-gray-700" data-alt="Portrait of a female patient looking thoughtful" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDeCdgzuV3Zq5qDcPursnETigo0UmwRHvuaJsYjZz6EbwQeyhzL8wtgBuunpo66T1Tvf2G8jn3-EtD145oXfdWsLwXj-rOOl7V_C4vVlAcOVgoJ3wqMzw9A3dGKEpq6JRGOSZQHxDBY-Qu5hXzXds4MDI2yLFpPACp3mE5JDRQJGsYN159shGxuCZtIPEX4LnZj0Rtdqaio6A1PGrZBvdFC6cAx5Ra2xn8MHWuYoAi24n00JkSpR8TX9GVmOyKHhQjANY22ocAfbik");'>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-base font-semibold leading-tight">Sarah L.</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-0.5">1 week ago</p>
+</div>
+</div>
+<div class="px-2 py-1 rounded-md bg-purple-50 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 text-xs font-semibold">
+                            Onsite Care
+                        </div>
+</div>
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-gray-300 dark:text-gray-600 text-[18px] fill-1">star</span>
+</div>
+<p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
+                        Nurse arrived on time for the onsite care, but the GPS map location sent was slightly off. Professional service otherwise.
+                    </p>
+<!-- Provider Response Block -->
+<div class="bg-gray-50 dark:bg-[#151f2b] p-3 rounded-lg border-l-4 border-primary">
+<p class="text-xs font-bold text-slate-900 dark:text-white mb-1">Your Response</p>
+<p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+                            Thank you for your feedback! We are updating our map integration to ensure better accuracy.
+                        </p>
+</div>
+<div class="flex items-center justify-between pt-2 mt-1">
+<p class="text-xs text-slate-400 italic">Replied 6 days ago</p>
+<div class="flex gap-4">
+<button class="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 transition-colors">
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+<span class="text-xs">5</span>
+</button>
+<button class="flex items-center gap-1.5 text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[18px]">flag</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Review Card 3 -->
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-[#1A2633] p-4 shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="flex justify-between items-start">
+<div class="flex items-center gap-3">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 ring-2 ring-gray-100 dark:ring-gray-700" data-alt="Portrait of a young male patient" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAzmUolQs8sR7XupUxZ5jN9UCaOmhKmjAmsW4_OHLWlGFoMcQt-HOcL4WAFBqBmp2QCUnoWFwpIt9jxYwXkdZh4pHsFj5UPfLcHrrCXWzfrDIlDmd7OQ-QRWFqB7JDAvmsAwGGezXQRDCA-U5rDnnPz8KoXjeahy_mmymeGyRwSyOllnkuS6Uo2qyPGM8vNFr74iaonYqyXajJBMA1hElJ13mbihrHMsWVkNu2ZHkxgc17qnItQW9iMOXY4yo3Oibk78EXzEHbiTDw");'>
+</div>
+<div>
+<p class="text-slate-900 dark:text-white text-base font-semibold leading-tight">Mike T.</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-0.5">2 weeks ago</p>
+</div>
+</div>
+<div class="px-2 py-1 rounded-md bg-green-50 dark:bg-green-900/30 text-green-600 dark:text-green-400 text-xs font-semibold">
+                            General
+                        </div>
+</div>
+<div class="flex gap-0.5">
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+<span class="material-symbols-outlined text-primary text-[18px] fill-1">star</span>
+</div>
+<p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
+                        Excellent follow-up communication after my appointment. The platform makes it easy to stay in touch.
+                    </p>
+<div class="flex items-center justify-between pt-2 border-t border-gray-100 dark:border-gray-800 mt-1">
+<button class="flex items-center gap-1.5 text-primary text-sm font-medium hover:bg-blue-50 dark:hover:bg-blue-900/20 px-3 py-1.5 rounded-lg transition-colors -ml-2">
+<span class="material-symbols-outlined text-[18px]">reply</span>
+                            Reply
+                        </button>
+<div class="flex gap-4">
+<button class="flex items-center gap-1.5 text-slate-400 hover:text-slate-600 transition-colors">
+<span class="material-symbols-outlined text-[18px]">thumb_up</span>
+<span class="text-xs">8</span>
+</button>
+<button class="flex items-center gap-1.5 text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined text-[18px]">flag</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Empty state for scrolling -->
+<div class="h-6"></div>
+</div>
+</div>
+<!-- BottomNavBar -->
+<div class="absolute bottom-0 w-full bg-white dark:bg-[#1A2633] border-t border-gray-200 dark:border-gray-800 px-6 pb-6 pt-3 z-50">
+<div class="flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[26px]">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[26px]">calendar_month</span>
+<span class="text-[10px] font-medium">Schedule</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[26px]">chat_bubble</span>
+<span class="text-[10px] font-medium">Messages</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-[26px] fill-1">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</div>
+</div>
+</div>
+</body></html>

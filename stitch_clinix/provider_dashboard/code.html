@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Provider Dashboard</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "primary-dark": "#0b63be",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#1e2936",
+                        "accent-blue": "#E3F2FD",
+                        "accent-orange": "#FFF3E0",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "3xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+        .font-variation-settings-fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-50 overflow-x-hidden pb-28">
+<div class="sticky top-0 z-20 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm px-5 pt-8 pb-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="bg-center bg-no-repeat bg-cover rounded-full size-12 ring-2 ring-primary/20" data-alt="Doctor profile picture, smiling professional woman in lab coat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBedtdhHYHcJ2jmnEbhXk9lSz4ZkRYJC2wEJ8XfhwO0BXQVM-9ag1_dnMhhvLccIDp4ywN5T1UgSDu_5j7u71qfmRBvVwh9_xxQsYgajVNQEOAGxfjt02OAkzws4PhLfL_-Jw-_89J6dSv-_qZ_HIjR0bpu_jWuR599fKRwPp5kQ2u13HgSjcdnd3bJ6o-COGRH-XLjNnMdqwKLg5zKp5qGR4DryqcB8wUyI6S2sDNr1VJST1KFIOuHoG7PU3MdLBcMMDGpnRSud84");'>
+</div>
+<div class="absolute bottom-0 right-0 size-3 bg-green-500 rounded-full border-2 border-white dark:border-background-dark"></div>
+</div>
+<div class="flex flex-col">
+<span class="text-sm font-medium text-slate-500 dark:text-slate-400">Good Morning,</span>
+<h2 class="text-lg font-bold leading-tight">Dr. Sarah Johnson</h2>
+</div>
+</div>
+<button class="relative p-2 rounded-full bg-white dark:bg-surface-dark shadow-sm text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+<span class="absolute top-2 right-2 size-2 bg-red-500 rounded-full"></span>
+</button>
+</div>
+</div>
+<div class="px-5 py-4">
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col justify-between rounded-3xl p-5 bg-gradient-to-br from-blue-500 to-blue-600 shadow-lg shadow-blue-500/20 text-white relative overflow-hidden group h-40">
+<div class="absolute -right-4 -top-4 size-24 bg-white/10 rounded-full blur-2xl group-hover:scale-110 transition-transform duration-500"></div>
+<div class="relative z-10 flex justify-between items-start">
+<div class="bg-white/20 p-2 rounded-xl backdrop-blur-sm">
+<span class="material-symbols-outlined">calendar_today</span>
+</div>
+<span class="bg-white/20 text-xs font-semibold px-2 py-1 rounded-lg backdrop-blur-sm">+2 new</span>
+</div>
+<div class="relative z-10">
+<h3 class="text-4xl font-bold">8</h3>
+<p class="text-blue-100 font-medium text-sm">Appointments</p>
+</div>
+</div>
+<div class="flex flex-col justify-between rounded-3xl p-5 bg-white dark:bg-surface-dark shadow-lg shadow-slate-200/50 dark:shadow-none border border-slate-100 dark:border-slate-800 relative overflow-hidden group h-40">
+<div class="absolute -right-4 -top-4 size-24 bg-orange-500/5 rounded-full blur-2xl group-hover:bg-orange-500/10 transition-colors duration-500"></div>
+<div class="relative z-10 flex justify-between items-start">
+<div class="bg-orange-50 dark:bg-orange-500/20 text-orange-600 dark:text-orange-400 p-2 rounded-xl">
+<span class="material-symbols-outlined">pending_actions</span>
+</div>
+<span class="material-symbols-outlined text-slate-300 dark:text-slate-600">arrow_forward</span>
+</div>
+<div class="relative z-10">
+<h3 class="text-4xl font-bold text-slate-900 dark:text-white">3</h3>
+<p class="text-slate-500 dark:text-slate-400 font-medium text-sm">Pending</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex gap-3 px-5 py-2 overflow-x-auto scrollbar-hide">
+<button class="flex h-10 min-w-max items-center gap-2 rounded-full bg-slate-900 dark:bg-white px-4 shadow-md transition-all">
+<span class="material-symbols-outlined text-white dark:text-slate-900 text-lg">calendar_month</span>
+<p class="text-white dark:text-slate-900 text-sm font-semibold">Today, Oct 24</p>
+</button>
+<button class="flex h-10 min-w-max items-center justify-center rounded-full bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-700 px-4 transition-all hover:border-slate-300 dark:hover:border-slate-600">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Tomorrow</p>
+</button>
+<button class="flex h-10 min-w-max items-center justify-center rounded-full bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-700 px-4 transition-all hover:border-slate-300 dark:hover:border-slate-600">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Wed 26</p>
+</button>
+<button class="flex h-10 min-w-max items-center justify-center rounded-full bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-700 px-4 transition-all hover:border-slate-300 dark:hover:border-slate-600">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Thu 27</p>
+</button>
+<button class="flex h-10 min-w-max items-center justify-center rounded-full bg-surface-light dark:bg-surface-dark border border-slate-200 dark:border-slate-700 px-4 transition-all hover:border-slate-300 dark:hover:border-slate-600">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium">Fri 28</p>
+</button>
+</div>
+<div class="pt-6 px-5">
+<h1 class="text-lg font-bold mb-4 flex items-center gap-2">
+<span class="size-2 rounded-full bg-primary animate-pulse"></span>
+            Up Next
+        </h1>
+<div class="bg-surface-light dark:bg-surface-dark rounded-3xl p-5 shadow-lg shadow-slate-200/50 dark:shadow-none border border-slate-100 dark:border-slate-800">
+<div class="flex gap-4 items-start mb-4">
+<div class="bg-center bg-no-repeat bg-cover rounded-2xl size-20 shrink-0" data-alt="Portrait of patient Michael Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC6F8CSvhARkrEzZtTJ-134gJ5-ooStZZUWt3I4bap-z-t9UbnOk0sw75z7YwzWyDXIj4i3LBK5-tSGvACxll3ya5bm7NbAQiYJ8oqaBDq9i6TdqRSAhFafUfO-IrGwtu8uspO5h6vSD63eVB5pYMjOA8b8gOsicgxkgkVjd0jU1WqTjMjLwMmGTlH0Be5Liop7ayahRHmK9mFByIRUXiK1DsVGFQWgJRS9pLNxnUkH7hNQ37p7CyUEmZdTRSlA4oIeWoZW88wbhuU");'>
+</div>
+<div class="flex flex-col flex-1">
+<div class="flex justify-between items-start">
+<div>
+<p class="text-lg font-bold text-slate-900 dark:text-white">Michael Doe</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-0.5">Male, 34 Years</p>
+</div>
+<span class="inline-flex items-center gap-1 bg-blue-50 dark:bg-blue-900/30 text-primary text-xs font-semibold px-2.5 py-1 rounded-full">
+<span class="material-symbols-outlined text-sm">videocam</span>
+                            Video
+                        </span>
+</div>
+<div class="flex items-center gap-2 mt-3 text-slate-600 dark:text-slate-300 text-sm font-medium bg-slate-50 dark:bg-slate-800/50 p-2 rounded-lg self-start">
+<span class="material-symbols-outlined text-lg text-primary">schedule</span>
+                        10:00 AM - 10:30 AM
+                    </div>
+</div>
+</div>
+<div class="flex gap-3 mt-4">
+<button class="flex-1 h-12 flex items-center justify-center gap-2 bg-primary hover:bg-blue-600 text-white rounded-2xl font-semibold text-sm transition-colors shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">call</span>
+                    Start Call
+                </button>
+<button class="flex-1 h-12 flex items-center justify-center gap-2 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-900 dark:text-white rounded-2xl font-semibold text-sm transition-colors">
+<span class="material-symbols-outlined">chat_bubble</span>
+                    Message
+                </button>
+</div>
+</div>
+</div>
+<div class="pt-8 px-5 pb-4">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold">Appointments</h2>
+<div class="flex bg-slate-100 dark:bg-slate-800 p-1 rounded-lg">
+<button class="px-3 py-1 text-xs font-semibold bg-white dark:bg-surface-dark text-slate-900 dark:text-white shadow-sm rounded-md">Upcoming</button>
+<button class="px-3 py-1 text-xs font-semibold text-slate-500 dark:text-slate-400 rounded-md">Past</button>
+</div>
+</div>
+<div class="flex flex-col gap-3">
+<div class="group relative bg-surface-light dark:bg-surface-dark p-4 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center gap-4">
+<div class="relative shrink-0">
+<div class="bg-center bg-no-repeat bg-cover rounded-2xl size-14" data-alt="Portrait of patient Jane Smith" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCs0xK6kg9_FfdUM0ZjMcJat2uEe6poXQnGZT5OLl0GhzoX8jGkpviUmBimiqLajhf01DlSVAcD3j9L8e5QrSLyzaBHJnp9Nbf00-RHkYFK5ZuR2d3bcWlZ53U2pS0PSER2vP6_BknpmG4eMiraNCRq13KMeAicpi6iYdz9fTg_zzxKOOTlX9DevsdpZp-rXcQURxityXSjJhrwqG0tBrghxQl6KWebMvdouyEjIg33hZUo_LIQJ7rwtEY6SO9kKorBiHNbmgprSSA");'></div>
+<div class="absolute -bottom-1 -right-1 bg-orange-100 dark:bg-orange-900 text-orange-600 dark:text-orange-300 rounded-md p-0.5 border border-white dark:border-surface-dark flex items-center justify-center">
+<span class="material-symbols-outlined text-[12px]">medical_services</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white text-base truncate">Jane Smith</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Check-up &amp; Vitals</p>
+</div>
+<span class="flex items-center gap-1 text-xs font-medium text-slate-900 dark:text-white bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-full">
+                                11:00 AM
+                            </span>
+</div>
+<div class="flex items-center gap-2 mt-2">
+<span class="inline-flex items-center gap-1 text-xs font-medium text-orange-700 dark:text-orange-300 bg-orange-50 dark:bg-orange-900/20 px-2 py-0.5 rounded-md">
+                                Onsite
+                            </span>
+</div>
+</div>
+<button class="size-10 flex items-center justify-center rounded-full bg-slate-50 dark:bg-slate-800 text-primary hover:bg-blue-50 dark:hover:bg-slate-700 transition-colors shrink-0">
+<span class="material-symbols-outlined">location_on</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed bottom-0 left-0 right-0 bg-surface-light dark:bg-surface-dark border-t border-slate-200 dark:border-slate-800 px-8 py-3 flex justify-between items-center z-50 safe-area-bottom shadow-[0_-5px_15px_rgba(0,0,0,0.05)]">
+<button class="flex flex-col items-center gap-1 text-primary w-16">
+<span class="material-symbols-outlined font-variation-settings-fill text-[26px]">home</span>
+<span class="text-[10px] font-semibold">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-slate-600 dark:hover:text-slate-300 w-16">
+<span class="material-symbols-outlined text-[26px]">calendar_month</span>
+<span class="text-[10px] font-medium">Schedule</span>
+</button>
+<button class="relative flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-slate-600 dark:hover:text-slate-300 w-16">
+<span class="absolute top-0 right-3 size-2 bg-red-500 rounded-full border-2 border-white dark:border-surface-dark"></span>
+<span class="material-symbols-outlined text-[26px]">chat_bubble</span>
+<span class="text-[10px] font-medium">Chats</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-slate-600 dark:hover:text-slate-300 w-16">
+<span class="material-symbols-outlined text-[26px]">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</div>
+
+</body></html>
